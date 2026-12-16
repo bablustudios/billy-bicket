@@ -25,6 +25,7 @@ This repository is the working record behind my sites: what I built, who built i
 - [field-notes/](field-notes/) — short accounts of decisions I made and what I'd test next time, each linked to its page.
 - [audio/](audio/) — clips in my own voice, with transcripts.
 - [methods/](methods/) — methods I use with clients, published once they've been used for real.
+- [reading/](reading/) — the books under the work, and why.
 
 ## A note on credit
 
