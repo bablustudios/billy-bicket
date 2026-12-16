@@ -7,7 +7,7 @@ This repository is the working record behind my sites: what I built, who built i
 - **Work with me:** [billybicket.org](https://www.billybicket.org/)
 - **Field notes:** [billybicket.org/tag/field-notes](https://www.billybicket.org/tag/field-notes/)
 - **How people learn to work with AI through one another:** [everyoneasks.org](https://everyoneasks.org/)
-- **Video:** Pull Up a Chair, with Billy Bicket, on YouTube
+- **Video:** [Pull Up a Chair, with Billy Bicket](https://www.youtube.com/@billybicket), on YouTube
 - **Write to me:** [billy@billybicket.org](mailto:billy@billybicket.org)
 
 ## The work, most recent first
