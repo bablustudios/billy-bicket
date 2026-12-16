@@ -1,5 +1,10 @@
 # Reading
 
+> **In short:** The handful of books and ideas I return to when I design a program, and why each one matters.  
+> **For:** Anyone curious where the way I work comes from.  
+> **Start with:** Nussbaum, at the top of the table.  
+> **Updated:** 16 December 2026
+
 The books and papers under the work. Not a list of everything I've read: the few I return to when I'm designing a program, and why.
 
 | Read | Why it's here |

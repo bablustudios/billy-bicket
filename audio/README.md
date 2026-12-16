@@ -1,6 +1,13 @@
 # Audio
 
+> **In short:** Three short clips, one to two minutes each, in my own voice, with full transcripts.  
+> **For:** Anyone who would rather listen than read.  
+> **Start with:** [Four out of four](#four-out-of-four), about what the Cultural Memory Lab's teams finished.  
+> **Updated:** 16 December 2026
+
 Clips in my own voice, about one to two minutes each. Recorded by me, lightly edited for pauses, with original music.
+
+**To listen:** click a clip's file name, then the download button (top right of the file page). The clips also play on [billybicket.org](https://www.billybicket.org/). Each transcript is below its link.
 
 ## Four out of four
 
