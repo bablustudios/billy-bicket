@@ -18,7 +18,7 @@ Where the way I work comes from, beyond the books above.
 - **Small groups as the unit of change.** Gandhi's village model; the Krishnamurti schools; Scott Heiferman and the early Meetup idea that people will get together in person if someone makes it easy.
 - **Design that people can live with.** John Maeda on simplicity; Stefan Sagmeister on voice; Maira Kalman on making work in your own register; Jan Chipchase on field notes.
 - **The long game.** Kevin Kelly.
-- **Resource sections.** Bill Graves, my philosophy teacher at City College of San Francisco, kept a book of favourite philosophers, stories and books for his students. The reading sections on my pages are modelled on it.
+- **Resource sections.** Bill Graves, my philosophy teacher at City College of San Francisco, kept a book of favourite philosophers, stories and books for his students. The reading sections I’m adding to my pages follow his example.
 
 ## A note on systems literacy
 
