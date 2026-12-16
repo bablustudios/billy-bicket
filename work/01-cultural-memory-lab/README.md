@@ -1,5 +1,10 @@
 # Cultural Memory Lab
 
+> **In short:** A small, funded group of community archives learned to publish their collections online, and all four teams finished.  
+> **For:** Anyone about to fund or run a cohort, fellowship or grant program.  
+> **Start with:** [What happened](#what-happened), then the [materials you can reuse](#materials-you-can-reuse).  
+> **Updated:** 16 December 2026
+
 **Maker Labs at [TechSoup](https://www.techsoup.org/), funded by the [Filecoin Foundation for the Decentralized Web](https://ffdweb.org/), produced with [Gray Area](https://grayarea.org/).**
 
 An incubator and microgrant program that helped community archives preserve public collections on decentralized storage (IPFS and Filecoin).

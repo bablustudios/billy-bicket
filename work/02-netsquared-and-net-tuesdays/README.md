@@ -1,5 +1,10 @@
 # NetSquared and Net Tuesdays
 
+> **In short:** A conference and a series of monthly evenings that volunteers went on to host for years, without me.  
+> **For:** Anyone building a network that should keep running after its founders step back.  
+> **Start with:** [What happened](#what-happened).  
+> **Updated:** 16 December 2026
+
 **At [TechSoup](https://www.techsoup.org/).**
 
 ## What I did

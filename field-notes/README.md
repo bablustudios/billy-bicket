@@ -1,5 +1,10 @@
 # Field notes
 
+> **In short:** Short accounts of decisions I made, and what I'd test before spending the money again.  
+> **For:** Anyone facing the same decision: renewing a grant, replacing the person who runs a program, paying for training.  
+> **Start with:** The question in the right-hand column that is closest to yours.  
+> **Updated:** 16 December 2026
+
 Short accounts of decisions I've made and what I'd test before spending the money again. Published at [billybicket.org/tag/field-notes](https://www.billybicket.org/tag/field-notes/).
 
 | Note | Service | Question it helps with |
